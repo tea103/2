@@ -28,15 +28,4 @@ docker rmi hello-world
 6. Stop and restart the container.
 7. Remove the container and Nginx image.
 
-part2 nginx
-cmd 
-docker run -d --name web -p 8080:80 nginx
-docker ps
-docker logs web
-docker exec -it web bash
-exit
-docker stop web
-docker start web
-docker stop web
-docker rm web
-docker rmi nginx
+
