@@ -1,0 +1,10 @@
+docker run -d --name web -p 8080:80 nginx
+docker ps
+docker logs web
+docker exec -it web bash
+exit
+docker stop web
+docker start web
+docker stop web
+docker rm web
+docker rmi nginx
